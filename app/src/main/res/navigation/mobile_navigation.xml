@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_noticias">
+
+
+
+<fragment
+        android:id="@+id/navigation_noticias"
+        android:name="com.tecsup.tecsup.ui.noticias.NoticiasFragment"
+        android:label="Noticias"
+        tools:layout="@layout/fragment_noticias" />
+
+
+    <fragment
+        android:id="@+id/navigation_cursos"
+        android:name="com.tecsup.tecsup.ui.cursos.CursosFragment"
+        android:label="Cursos"
+        tools:layout="@layout/fragment_cursos" />
+
+
+    <fragment
+        android:id="@+id/navigation_perfil"
+        android:name="com.tecsup.tecsup.ui.perfil.PerfilFragment"
+        android:label="Perfil"
+        tools:layout="@layout/fragment_perfil" />
+
+</navigation>
